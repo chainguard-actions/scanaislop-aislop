@@ -1,0 +1,11 @@
+version: 1
+
+exclude:
+  - node_modules
+
+security:
+  audit: false
+
+ci:
+  failBelow: 0
+  format: json
