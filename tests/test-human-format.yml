@@ -1,0 +1,30 @@
+name: Test human format scan
+on:
+  workflow_dispatch:
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2
+      - id: action
+        uses: .
+        with:
+          directory: tests/fixtures/clean-project
+          version: "0.24.0"
+          format: human
+          node-version: "22"
+      - name: Assert action succeeded and node 22 installed
+        env:
+          OUTCOME: ${{ steps.action.outcome }}
+        run: |
+          echo "outcome: $OUTCOME"
+          if [ "$OUTCOME" != "success" ]; then
+            echo "FAIL: expected success"
+            exit 1
+          fi
+          v="$(node --version)"
+          echo "node: $v"
+          case "$v" in
+            v22.*) echo "PASS" ;;
+            *) echo "FAIL: expected node v22"; exit 1 ;;
+          esac

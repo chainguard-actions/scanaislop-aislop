@@ -1,0 +1,59 @@
+name: Test resolve-version.sh logic
+on:
+  workflow_dispatch:
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2
+      - name: Assert version resolution cases
+        run: |
+          S="$GITHUB_WORKSPACE/action/resolve-version.sh"
+          fail=0
+          check() {
+            expected="$1"; shift
+            actual="$(bash "$S" "$@")"
+            echo "args=[$*] actual=$actual expected=$expected"
+            if [ "$actual" != "$expected" ]; then
+              echo "FAIL"
+              fail=1
+            fi
+          }
+          # explicit input wins
+          check "0.18.0" "0.18.0" "/x" "v0.20.0"
+          check "latest" "latest" "" ""
+          # release tag ref
+          check "0.18.1" "" "/x" "v0.18.1"
+          check "1.2.3-beta.1" "" "/x" "v1.2.3-beta.1"
+          # major-only ref -> latest
+          check "latest" "" "/x" "v1"
+          check "latest" "" "/x" "main"
+          # ref derived from _actions path
+          check "0.24.0" "" "/home/runner/work/_actions/scanaislop/aislop/v0.24.0" ""
+          # sha ref with package.json
+          d="$(mktemp -d)"
+          printf '{\n  "name": "aislop",\n  "version": "9.8.7"\n}\n' > "$d/package.json"
+          check "9.8.7" "" "$d" "0123456789abcdef0123456789abcdef01234567"
+          # sha ref without package.json -> latest
+          e="$(mktemp -d)"
+          check "latest" "" "$e" "0123456789abcdef0123456789abcdef01234567"
+          if [ "$fail" -ne 0 ]; then
+            echo "FAIL: some cases failed"
+            exit 1
+          fi
+          echo "PASS"
+      - id: action
+        uses: .
+        with:
+          directory: tests/fixtures/clean-project
+          version: "0.24.0"
+      - name: Assert action with explicit version succeeded
+        env:
+          OUTCOME: ${{ steps.action.outcome }}
+        run: |
+          echo "outcome: $OUTCOME"
+          if [ "$OUTCOME" != "success" ]; then
+            echo "FAIL: expected success"
+            exit 1
+          fi
+          echo "PASS"
