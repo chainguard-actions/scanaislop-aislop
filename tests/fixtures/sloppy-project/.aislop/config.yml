@@ -1,0 +1,26 @@
+version: 1
+
+exclude:
+  - node_modules
+  - .git
+
+engines:
+  format: true
+  lint: true
+  code-quality: true
+  ai-slop: true
+  architecture: false
+  security: false
+
+security:
+  audit: false
+
+quality:
+  maxFunctionLoc: 5
+  maxFileLoc: 10
+  maxNesting: 1
+  maxParams: 1
+
+ci:
+  failBelow: 100
+  format: json
