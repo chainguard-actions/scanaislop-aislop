@@ -1,5 +1,5 @@
-import { t as APP_VERSION } from "./version-413a98cc.js";
-import { i as ENGINE_INFO, n as withFindingAssessments, t as summarizeFindingAssessments } from "./finding-assessment-35a46830.js";
+#!/usr/bin/env node
+import { i as APP_VERSION, n as withFindingAssessments, r as ENGINE_INFO, t as summarizeFindingAssessments } from "./cli.js";
 // src/output/json.ts
 const buildJsonOutput = (results, scoreResult, fileCount, elapsedMs, coverage, baseline) => {
 	const allDiagnostics = results.flatMap((r) => r.diagnostics);

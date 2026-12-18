@@ -4,9 +4,13 @@
   "version": "v0.24.2",
   "commit_sha": "84139ea96cc676fad45b76ab17fbc4b027a7d0b1",
   "url": "https://github.com/scanaislop/aislop",
-  "policy_sha": "d636be7e43ef829af6e853da6b3c7566db9f72fe",
+  "policy_sha": "374911c4be584df24e6da57af2d990570ef0f859",
   "test_policy_sha": "843adf9e4b8f85d0c08b27b9d0b09dd094b54702",
   "test_agent_version": "2",
   "harden_agent_version": "2",
-  "dependency_fingerprint": "sha256:62c1e73d483d5f89207c9b12da866962abf97ea1bdc7b7f62ae2ad3e27a3ab32"
+  "dist_artifact": {
+    "gcs_uri": "gs://patch-actions-node-artifacts/dist-artifacts/scanaislop/aislop/v0.24.2/sha256-1cb1bc4e39af84e24c50601790a42cee9c26951344c4d7cfa83ac5ad29d5c174.tar.gz",
+    "sha256": "1cb1bc4e39af84e24c50601790a42cee9c26951344c4d7cfa83ac5ad29d5c174",
+    "size_bytes": 695304
+  }
 }

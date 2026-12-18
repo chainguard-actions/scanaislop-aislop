@@ -1,5 +1,6 @@
+#!/usr/bin/env node
 import path from "node:path";
-import { t as APP_VERSION } from "./version-413a98cc.js";
+import { i as APP_VERSION } from "./cli.js";
 // src/output/sarif.ts
 const SARIF_VERSION = "2.1.0";
 const SARIF_SCHEMA = "https://raw.githubusercontent.com/oasis-tcs/sarif-spec/master/Schemata/sarif-schema-2.1.0.json";
