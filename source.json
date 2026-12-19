@@ -1,6 +1,16 @@
 {
   "owner": "scanaislop",
   "repo": "aislop",
-  "version": "",
-  "url": "https://github.com/scanaislop/aislop"
+  "version": "v0.25.0",
+  "commit_sha": "ccfc2b052682143544cff01afd053c1741d81337",
+  "url": "https://github.com/scanaislop/aislop",
+  "policy_sha": "374911c4be584df24e6da57af2d990570ef0f859",
+  "test_policy_sha": "843adf9e4b8f85d0c08b27b9d0b09dd094b54702",
+  "test_agent_version": "2",
+  "harden_agent_version": "2",
+  "dist_artifact": {
+    "gcs_uri": "gs://patch-actions-node-artifacts/dist-artifacts/scanaislop/aislop/v0.25.0/sha256-2dc247ee3768e55067f84bd4fff0f5c1a3d01cf4e0d95041b99f10ed858b47a7.tar.gz",
+    "sha256": "2dc247ee3768e55067f84bd4fff0f5c1a3d01cf4e0d95041b99f10ed858b47a7",
+    "size_bytes": 699399
+  }
 }
