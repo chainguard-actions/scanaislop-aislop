@@ -37,6 +37,7 @@ Hardened by [Chainguard](https://www.chainguard.dev) from the upstream action at
 | v0.24.2 | [`v0.24.2`](https://github.com/chainguard-actions/scanaislop-aislop/tree/v0.24.2) | [`84139ea`](https://github.com/scanaislop/aislop/commit/84139ea96cc676fad45b76ab17fbc4b027a7d0b1) | [`HARDENING.md`](https://github.com/chainguard-actions/scanaislop-aislop/blob/v0.24.2/HARDENING.md) |
 | v0.24.3 | [`v0.24.3`](https://github.com/chainguard-actions/scanaislop-aislop/tree/v0.24.3) | [`b12c0fa`](https://github.com/scanaislop/aislop/commit/b12c0faeaee77c3e6b52ae2d3bca7544f76dadf0) | [`HARDENING.md`](https://github.com/chainguard-actions/scanaislop-aislop/blob/v0.24.3/HARDENING.md) |
 | v0.25.0 | [`v0.25.0`](https://github.com/chainguard-actions/scanaislop-aislop/tree/v0.25.0) | [`ccfc2b0`](https://github.com/scanaislop/aislop/commit/ccfc2b052682143544cff01afd053c1741d81337) | [`HARDENING.md`](https://github.com/chainguard-actions/scanaislop-aislop/blob/v0.25.0/HARDENING.md) |
+| v0.25.1 | [`v0.25.1`](https://github.com/chainguard-actions/scanaislop-aislop/tree/v0.25.1) | [`6b2f3fb`](https://github.com/scanaislop/aislop/commit/6b2f3fb4eea73fa557167f7b63a71145765887b3) | [`HARDENING.md`](https://github.com/chainguard-actions/scanaislop-aislop/blob/v0.25.1/HARDENING.md) |
 | v1 | [`v1`](https://github.com/chainguard-actions/scanaislop-aislop/tree/v1) | [`ec7589f`](https://github.com/scanaislop/aislop/commit/ec7589f9a97ef6905c0930fcad6e1eeeecd7efb5) | — |
 
 ## Privacy
